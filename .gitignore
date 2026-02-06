@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Images
+images
+src/vision/dataset
+
+# Not used yet
+src/vision/models/detector
+
+# Helper scripts
+helper.py
+trainer.py

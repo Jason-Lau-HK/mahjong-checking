@@ -1,0 +1,13 @@
+[project]
+name = "mahjong-checking"
+version = "0.1.0"
+description = "A Python module that checks mahjong tiles and hands"
+readme = "README.md"
+authors = [
+    {name = "Lau Pak Hei", email = "jasonlauatwork@gmail.com" }
+]
+license = { file = "GPL-3.0-only" }
+requires-python = ">=3.12"
+dependencies = [
+    "tensorflow"
+]
